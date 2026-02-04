@@ -1,0 +1,6 @@
+zmq_client_node:
+  ros__parameters:
+    server_ip: "127.0.0.1"
+    server_port: "5555"
+    scoutstatus_topic: "/scout_status"
+    navsatfix_topic: "/navsatfix"
